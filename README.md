@@ -18,7 +18,7 @@
 - 🌱 Currently learning **Deep Neural Networks, Model Fine-Tuning.**
 - 📊 Skilled in **Python, SQL, Pandas, NumPy, Power BI, Tableau, and Excel**  
 - 👨‍💻 Explore all my projects on [**my Portfolio**](https://tinyurl.com/aayusharma)  
-- 📫 Reach me at **aayush.design19@gmail.com**
+- 📫 Reach me at **aayush.mlops@gmail.com**
 
 ---
 
